@@ -1,8 +1,8 @@
 site_name: chromadose
 site_description: Modern multichannel radiochromic film dosimetry
-site_url: https://cptfinch.github.io/chromadose
-repo_url: https://github.com/cptfinch/chromadose
-repo_name: cptfinch/chromadose
+site_url: https://adjoint-uk.github.io/chromadose
+repo_url: https://github.com/Adjoint-uk/chromadose
+repo_name: Adjoint-uk/chromadose
 
 theme:
   name: material

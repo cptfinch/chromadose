@@ -47,7 +47,7 @@
 | Methods | ✅ All 4 implemented | + Pre-trained ANN weights, FLASH mode |
 | Tests | ✅ 92 tests | + Clinical validation dataset |
 | DICOM | ✅ RT Dose import | + RT Dose export, DICOM SR |
-| Docs | ✅ Deployed (cptfinch.github.io/chromadose) | + Example notebooks |
+| Docs | ✅ Deployed (adjoint-uk.github.io/chromadose) | + Example notebooks |
 | Publication | ❌ None | Peer-reviewed paper in J. Appl. Clin. Med. Phys. |
 | PyPI | ✅ Published v0.9.1 | v1.0.0 after clinical validation |
 | Clinical validation | ❌ None | 10-15 IMRT/VMAT/SRS cases vs TPS |
@@ -62,7 +62,7 @@
 - [x] Add PyPI badge to README
 - [ ] Post to AAPM medical physics Slack/forum: "First open-source Multigaussian film dosimetry"
 
-### M2 — Deploy documentation site ✅ DONE (live at cptfinch.github.io/chromadose)
+### M2 — Deploy documentation site ✅ DONE (live at adjoint-uk.github.io/chromadose)
 - [x] Deploy mkdocs-material site to GitHub Pages
 - [ ] Add live examples (rendered Jupyter notebooks via nbconvert)
 - [ ] Add installation + quick-start as first page

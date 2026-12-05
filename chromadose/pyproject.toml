@@ -53,11 +53,11 @@ docs = [
 chromadose = "chromadose.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/cptfinch/chromadose"
-Documentation = "https://cptfinch.github.io/chromadose/"
-Repository = "https://github.com/cptfinch/chromadose"
-Issues = "https://github.com/cptfinch/chromadose/issues"
-Changelog = "https://github.com/cptfinch/chromadose/blob/main/CHANGELOG.md"
+Homepage = "https://github.com/Adjoint-uk/chromadose"
+Documentation = "https://adjoint-uk.github.io/chromadose/"
+Repository = "https://github.com/Adjoint-uk/chromadose"
+Issues = "https://github.com/Adjoint-uk/chromadose/issues"
+Changelog = "https://github.com/Adjoint-uk/chromadose/blob/main/CHANGELOG.md"
 
 [tool.setuptools.packages.find]
 where = ["src"]

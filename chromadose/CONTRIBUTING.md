@@ -12,7 +12,7 @@ clinical-use claims.
 ## Quick start
 
 ```bash
-git clone https://github.com/cptfinch/chromadose
+git clone https://github.com/Adjoint-uk/chromadose
 cd chromadose/chromadose   # the installable package lives one level down
 uv sync                    # installs the project + dev deps
 uv run pytest -q           # 92 tests should pass
@@ -87,7 +87,7 @@ Good first issues are labelled `good first issue` on GitHub.
 
 ## Areas where help is especially welcome
 
-See the [GitHub Issues](https://github.com/cptfinch/chromadose/issues) and [milestones](https://github.com/cptfinch/chromadose/milestones) for the live roadmap. High-impact areas:
+See the [GitHub Issues](https://github.com/Adjoint-uk/chromadose/issues) and [milestones](https://github.com/Adjoint-uk/chromadose/milestones) for the live roadmap. High-impact areas:
 
 - **Clinical validation data** — anonymised IMRT/VMAT/SRS films vs
   TPS reference dose, for the validation publication (M3)

@@ -22,7 +22,7 @@ pip install chromadose[dev]
 ## From Source
 
 ```bash
-git clone https://github.com/cptfinch/chromadose.git
+git clone https://github.com/Adjoint-uk/chromadose.git
 cd chromadose
 pip install -e ".[dev]"
 ```
